@@ -1,0 +1,2 @@
+# Students' Association Portal
+A members-only portal for students aged 10–17. Students sign up with a username, name and birthdate; anyone outside the age range is banned automatically. The Association President (unlocked once with a role code) hands out roles: Administrators moderate members and post notifications, Liaisons post staff–student relations notices, Journalists publish news articles and videos, and Students read everything.
