@@ -1,4 +1,13 @@
 {
-  "id": "e1ybrwvqav",
-  "accessMode": "external"
+  "runtime": "start",
+  "project": {
+    "name": "Students' Association",
+    "basePublicIdentifier": "5c50c0e06e97824c"
+  },
+  "integrations": {
+    "github": {
+      "type": "github",
+      "connectionId": "svc_597350"
+    }
+  }
 }

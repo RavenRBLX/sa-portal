@@ -1,0 +1,395 @@
+{
+  "tables": [
+    {
+      "id": "taoVfkonC1Z",
+      "sdkName": "profiles",
+      "name": "Profiles",
+      "primaryFieldId": "fpLX2XVUHsJ",
+      "fields": [
+        {
+          "id": "fpLX2XVUHsJ",
+          "sdkName": "username",
+          "definition": {
+            "name": "Username",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fpwhHvuFWqo",
+          "sdkName": "account",
+          "definition": {
+            "name": "Account",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": true
+            }
+          }
+        },
+        {
+          "id": "f7aTwBdSz4K",
+          "sdkName": "firstName",
+          "definition": {
+            "name": "First Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fcBTcVT66nr",
+          "sdkName": "lastName",
+          "definition": {
+            "name": "Last Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fbDjdgjdvLA",
+          "sdkName": "birthdate",
+          "definition": {
+            "name": "Birthdate",
+            "type": "date",
+            "template": {
+              "dateFormat": "local"
+            }
+          }
+        },
+        {
+          "id": "frV3kuPVE16",
+          "sdkName": "role",
+          "definition": {
+            "name": "Role",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "451v",
+                  "label": "Student",
+                  "color": "purple"
+                },
+                {
+                  "value": "9n2a",
+                  "label": "Journalist",
+                  "color": "orange"
+                },
+                {
+                  "value": "ufVx",
+                  "label": "Liaison",
+                  "color": "blue"
+                },
+                {
+                  "value": "gQez",
+                  "label": "Administrator",
+                  "color": "gray"
+                },
+                {
+                  "value": "eeg9",
+                  "label": "Association President",
+                  "color": "red"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "fsw4qsYfQng",
+          "sdkName": "banned",
+          "definition": {
+            "name": "Banned",
+            "type": "checkbox",
+            "template": {}
+          }
+        },
+        {
+          "id": "fgFmKHSEM8E",
+          "sdkName": "banReason",
+          "definition": {
+            "name": "Ban Reason",
+            "type": "single_line_text",
+            "template": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "tj2hJSKye18",
+      "sdkName": "notifications",
+      "name": "Notifications",
+      "primaryFieldId": "fftcjJF5H64",
+      "fields": [
+        {
+          "id": "fftcjJF5H64",
+          "sdkName": "title",
+          "definition": {
+            "name": "Title",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fkuVpus78Lx",
+          "sdkName": "body",
+          "definition": {
+            "name": "Body",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fwKrCKBAEeb",
+          "sdkName": "category",
+          "definition": {
+            "name": "Category",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "hZbz",
+                  "label": "General",
+                  "color": "purple"
+                },
+                {
+                  "value": "m57w",
+                  "label": "Staff-Student Relations",
+                  "color": "orange"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "fhnXrMiJ43M",
+          "sdkName": "author",
+          "definition": {
+            "name": "Author",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": false
+            }
+          }
+        },
+        {
+          "id": "f5Ho8K98JR7",
+          "sdkName": "authorUsername",
+          "definition": {
+            "name": "Author Username",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f6tidbefXHx",
+          "sdkName": "createdAt",
+          "definition": {
+            "name": "Created At",
+            "type": "created_at",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tf3uFqBKuvE",
+      "sdkName": "newsPosts",
+      "name": "News Posts",
+      "primaryFieldId": "fxw81MXKhaH",
+      "fields": [
+        {
+          "id": "fxw81MXKhaH",
+          "sdkName": "title",
+          "definition": {
+            "name": "Title",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f1seVHLSyLC",
+          "sdkName": "body",
+          "definition": {
+            "name": "Body",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fgHb13w8mQc",
+          "sdkName": "videoUrl",
+          "definition": {
+            "name": "Video Url",
+            "type": "url",
+            "template": {}
+          }
+        },
+        {
+          "id": "fnnSkoxvsqc",
+          "sdkName": "author",
+          "definition": {
+            "name": "Author",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": false
+            }
+          }
+        },
+        {
+          "id": "f6VGEciTxSA",
+          "sdkName": "authorUsername",
+          "definition": {
+            "name": "Author Username",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fsqEBCvHywG",
+          "sdkName": "createdAt",
+          "definition": {
+            "name": "Created At",
+            "type": "created_at",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "t87UxQ2HSzB",
+      "sdkName": "moderationLog",
+      "name": "Moderation Log",
+      "primaryFieldId": "fkueqE2ZJK3",
+      "fields": [
+        {
+          "id": "fkueqE2ZJK3",
+          "sdkName": "action",
+          "definition": {
+            "name": "Action",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "ftQNV26Ln7G",
+          "sdkName": "actorUsername",
+          "definition": {
+            "name": "Actor Username",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f6egbE8i89J",
+          "sdkName": "targetUsername",
+          "definition": {
+            "name": "Target Username",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fppVgMttHva",
+          "sdkName": "details",
+          "definition": {
+            "name": "Details",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fpwJ8FyWEyP",
+          "sdkName": "createdAt",
+          "definition": {
+            "name": "Created At",
+            "type": "created_at",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "trjWHJF25Ti",
+      "sdkName": "chatMessages",
+      "name": "Chat Messages",
+      "primaryFieldId": "fsUmFZjxirK",
+      "fields": [
+        {
+          "id": "fsUmFZjxirK",
+          "sdkName": "body",
+          "definition": {
+            "name": "Body",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f86f13iqSJL",
+          "sdkName": "author",
+          "definition": {
+            "name": "Author",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": false
+            }
+          }
+        },
+        {
+          "id": "fagu98hzCDR",
+          "sdkName": "authorUsername",
+          "definition": {
+            "name": "Author Username",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f8KDQAyLvzm",
+          "sdkName": "authorRole",
+          "definition": {
+            "name": "Author Role",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f8yunLYFURd",
+          "sdkName": "createdAt",
+          "definition": {
+            "name": "Created At",
+            "type": "created_at",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
